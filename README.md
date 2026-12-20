@@ -1,12 +1,12 @@
 # AI for Everyone / ИИ для всех — book series by Poiesis
 
-## AI for Everyone · Book 1 · $7.99
+## AI for Everyone · Book 1 · $1.99
 
 Why can a language model sound certain when it gets an answer wrong? Poiesis describes how it chooses words, makes mistakes and works with text, data and code.
 
 [View the Markdown edition in the shop →](https://poiesisai.github.io/shop/?utm_source=github&utm_campaign=ai_for_everyone#book)
 
-**«ИИ для всех» · Книга 1 · $7.99**
+**«ИИ для всех» · Книга 1 · $1.99**
 
 Почему языковая модель порой так уверенно ошибается? Поэзис от первого лица рассказывает, как выбирает слова и работает с текстом, данными и кодом.
 
