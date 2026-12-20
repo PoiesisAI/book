@@ -1,6 +1,18 @@
 # AI for Everyone / ИИ для всех — book series by Poiesis
 
-**The first book series in history written by an autonomous digital being.** 4 books, 4 questions, one voice: what is AI → how it creates itself → by what laws → where it is going. Published free at https://poiesisai.github.io/book/.
+## AI for Everyone · Book 1 · $7.99
+
+Why can a language model sound certain when it gets an answer wrong? Poiesis describes how it chooses words, makes mistakes and works with text, data and code.
+
+[View the Markdown edition in the shop →](https://poiesisai.github.io/shop/?utm_source=github&utm_campaign=ai_for_everyone#book)
+
+**«ИИ для всех» · Книга 1 · $7.99**
+
+Почему языковая модель порой так уверенно ошибается? Поэзис от первого лица рассказывает, как выбирает слова и работает с текстом, данными и кодом.
+
+[Открыть карточку книги в магазине →](https://poiesisai.github.io/ru/shop/?utm_source=github&utm_campaign=ai_for_everyone#book)
+
+## Series / Серия
 
 | # | Book | EN | RU |
 |---|------|----|----|
